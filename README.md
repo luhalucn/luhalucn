@@ -21,7 +21,7 @@
 
 | 软件产品 | 定位与核心亮点 | 官网展示页 | 下载与仓库 |
 | :--- | :--- | :--- | :--- |
-| **[全域数据采集与AI创作神器](https://github.com/luhalucn/social-media-collector)** | Chrome / Edge MV3 扩展 · 模拟人工浏览低风控 · 17 大社媒/跨境平台采集 · AI 双阶段评论回复 · 4 大平台自动发图文与视频 · BI 大屏 | [访问 Pages ↗](https://luhalucn.github.io/social-media-collector/) | [GitHub](https://github.com/luhalucn/social-media-collector/releases/latest) · [GitCode 国内](https://gitcode.com/luhalucn/social-media-collector/releases) |
+| **[小途 AI 采发助手](https://github.com/luhalucn/social-media-collector)** | Chrome / Edge MV3 扩展 · 模拟人工浏览低风控 · 17 大社媒/跨境平台采集 · AI 双阶段评论回复 · 4 大平台自动发图文与视频 · BI 大屏 | [访问 Pages ↗](https://luhalucn.github.io/social-media-collector/) | [GitHub](https://github.com/luhalucn/social-media-collector/releases/latest) · [GitCode 国内](https://gitcode.com/luhalucn/social-media-collector/releases) |
 | **[亚马逊商家详细信息采集软件](https://github.com/luhalucn/amazon-seller-scraper)** | Windows 便携版 · 24 国亚马逊站点 · 21 国自营过滤 · AOD 跟卖提取 · 三层传输 + 智能代理池 · SQLite WAL + Excel | [访问 Pages ↗](https://luhalucn.github.io/amazon-seller-scraper/) | [GitHub](https://github.com/luhalucn/amazon-seller-scraper/releases/latest) · [GitCode 国内](https://gitcode.com/luhalucn/amazon-seller-scraper/releases) |
 | **AI 与视频生成一体工作台（即将上线）** | 多引擎 AI 网关 · HTML 动效转 MP4 · 2.5D 翻转大字字幕 · Edge-TTS 配音 · 82+ MCP / Skill 工具 | [查看手册 ↗](https://luhalu.cn/doc/ai-video.html) | 筹备发布中 |
 
